@@ -21,3 +21,12 @@ class Solution{
             return inorder;
         }
 }
+
+/*
+so baiscally humne left ko stack me dala agar node null nhi hai left ko badhate hue 
+
+if empty break 
+
+phir top ko store karke pop and then vector me ppush 
+then move right
+*/
